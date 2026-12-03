@@ -204,6 +204,10 @@ civitai|loras|krea2-realism-v1___v2_krea2-realism-v2.safetensors|https://civitai
 civitai|loras|bfs_-_best_face_swap_krea_2_body_swap_exp__v1.safetensors|https://civitai.com/api/download/models/3188610
 civitai|loras|bfs_-_best_face_swap_krea_2_-_v1_experimental.safetensors|https://civitai.com/api/download/models/3181157
 huggingface|loras|kirsten_vh_krea2.safetensors|https://huggingface.co/kiddvmn/kirsten_vh_krea2/resolve/main/kirsten_vh_krea2.safetensors
+huggingface|loras|lexi_vh_krea2.safetensors|https://huggingface.co/kiddvmn/lexi_vh/resolve/main/lexi_vh.safetensors
+huggingface|loras|kdmn1000_krea2.safetensors|https://huggingface.co/kiddvmn/kdmn_krea2/resolve/main/kdmn_krea2_000001000.safetensors
+huggingface|loras|kdmn1500_krea2.safetensors|https://huggingface.co/kiddvmn/kdmn_krea2/resolve/main/kdmn_krea2_000001500.safetensors
+huggingface|loras|kdmn2000_krea2.safetensors|https://huggingface.co/kiddvmn/kdmn_krea2/resolve/main/kdmn_krea2_000002000.safetensors
 huggingface|loras|claw97style.safetensors|https://huggingface.co/kiddvmn/claw97style/resolve/main/claw97style.safetensors
 huggingface|loras|claw97style_000002000.safetensors|https://huggingface.co/kiddvmn/claw97style/resolve/main/claw97style_000002000.safetensors
 huggingface|upscale_models|x1_ITF_SkinDiffDetail_Lite_v1.pth|https://huggingface.co/gemasai/x1_ITF_SkinDiffDetail_Lite_v1/resolve/main/x1_ITF_SkinDiffDetail_Lite_v1.pth
