@@ -178,6 +178,7 @@ while IFS='|' read -r name url; do
         ((nodes_failed+=1))
     fi
 done <<'NODES_LIST'
+Frontend|https://github.com/cosmicbuffalo/comfyui-mobile-frontend
 ComfyUI-krea2-negpip|https://github.com/blue-pen5805/ComfyUI-krea2-negpip
 ComfyUI-PromptRandomChoice|https://github.com/ruminar/ComfyUI-PromptRandomChoice
 ComfyUI-Image-Saver|https://github.com/alexopus/ComfyUI-Image-Saver
